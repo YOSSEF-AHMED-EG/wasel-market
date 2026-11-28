@@ -6,7 +6,7 @@
 
 ## تحميل التطبيق
 
-[تحميل واصل ماركت — أندرويد (الإصدار 1.0.10)](https://github.com/ahala1842-creator/wasel-market/releases/download/v1.0.10/wasel-market.apk)
+[تحميل واصل ماركت — أندرويد (الإصدار 1.0.10)](https://github.com/YOSSEF-AHMED-EG/wasel-market/releases/download/v1.0.10/wasel-market.apk)
 
 - يعمل على أندرويد 7.0 فأحدث.
 - حمّل ملف APK، واسمح بالتثبيت من مصادر غير معروفة، ثم افتح التطبيق.
